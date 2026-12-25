@@ -28,7 +28,7 @@ WSL2의 Ubuntu에서 Docker를 사용해 Nginx 기반 웹페이지를 빌드하�
 프로젝트와 실습 파일은 Linux 홈 디렉터리 아래에 두었음.
 
 ```text
-/home/hangang2221/projects/dev-workstation-mission
+$HOME/projects/dev-workstation-mission
 ```
 
 ![프로젝트 구조](evidence/06-project-structure-clean.png)
@@ -177,7 +177,7 @@ WSL 프로젝트의 `site` 디렉터리를 Nginx 컨테이너의 웹 루트에 �
 ```bash
 docker run -d --name mission-bind-proof \
   -p 8082:80 \
-  -v /home/hangang2221/projects/dev-workstation-mission/site:/usr/share/nginx/html:ro \
+  -v $HOME/projects/dev-workstation-mission/site:/usr/share/nginx/html:ro \
   nginx:alpine
 ```
 
@@ -285,7 +285,7 @@ wsl -d Ubuntu -- /usr/bin/docker stop mission-web-proof
 ### 절대경로와 상대경로
 
 - 절대경로는 `/`부터 시작하는 전체 경로다. 바인드 마운트에서는 현재 작업 위치와 관계없이 호스트의 특정 폴더를 지정하기 위해 사용한다.
-- 이 프로젝트의 바인드 마운트 호스트 경로는 `/home/hangang2221/projects/dev-workstation-mission/site`이고, 컨테이너 경로는 `/usr/share/nginx/html`이다.
+- 이 프로젝트의 바인드 마운트 호스트 경로는 `$HOME/projects/dev-workstation-mission/site`이고, 컨테이너 경로는 `/usr/share/nginx/html`이다.
 - 상대경로는 현재 위치나 빌드 컨텍스트를 기준으로 한 경로다. Dockerfile의 `COPY site/ /usr/share/nginx/html/`에서 `site/`는 프로젝트 루트인 빌드 컨텍스트 기준 상대경로다.
 
 ### 바인드 마운트와 Docker 볼륨

@@ -27,8 +27,8 @@
 <li>Git: 2.53.0</li>
 <li>편집기: Visual Studio Code, WSL 확장 사용</li>
 </ul>
-<p data-source-line="15" data-source-line-end="17"><img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/01-wsl-version.png" alt="WSL 및 실행 환경" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/01-wsl-version.png" loading="lazy" decoding="async" data-omv-max-mb="24">
-<img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/02-environment.png" alt="환경 버전 확인" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/02-environment.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="15" data-source-line-end="17"><img src="evidence/01-wsl-version.png" alt="WSL 및 실행 환경" data-omv-local-src="evidence/01-wsl-version.png" loading="lazy" decoding="async" data-omv-max-mb="24">
+<img src="evidence/02-environment.png" alt="환경 버전 확인" data-omv-local-src="evidence/02-environment.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <h2 id="3-" tabindex="-1" data-source-line="18" data-source-line-end="19">3. 프로젝트 구조</h2>
 <table data-source-line="20" data-source-line-end="26">
 <thead>
@@ -57,9 +57,9 @@
 </tbody>
 </table>
 <p data-source-line="27" data-source-line-end="28">프로젝트와 실습 파일은 Linux 홈 디렉터리 아래에 두었다.</p>
-<pre data-source-line="29" data-source-line-end="32" class="language-text" tabindex="0"><code class="language-text">/home/hangang2221/projects/dev-workstation-mission
+<pre data-source-line="29" data-source-line-end="32" class="language-text" tabindex="0"><code class="language-text">$HOME/projects/dev-workstation-mission
 </code></pre>
-<p data-source-line="33" data-source-line-end="34"><img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/06-project-structure-clean.png" alt="프로젝트 구조" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/06-project-structure-clean.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="33" data-source-line-end="34"><img src="evidence/06-project-structure-clean.png" alt="프로젝트 구조" data-omv-local-src="evidence/06-project-structure-clean.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <h2 id="4-" tabindex="-1" data-source-line="35" data-source-line-end="36">4. 터미널 기본 조작</h2>
 <p data-source-line="37" data-source-line-end="38"><code>pwd</code>, <code>ls -la</code>, <code>mkdir</code>, <code>touch</code>, <code>cat</code>, <code>cp</code>, <code>mv</code>, <code>rm</code>을 사용해 현재 위치 확인, 파일·폴더 생성, 내용 확인, 복사, 이동 및 삭제를 실습했다.</p>
 <pre data-source-line="39" data-source-line-end="51" class="language-bash" tabindex="0"><code class="language-bash"><span class="token builtin class-name">pwd</span>
@@ -74,7 +74,7 @@
 <span class="token function">rm</span> archive/renamed.txt
 </code></pre>
 <p data-source-line="52" data-source-line-end="53"><code>cat first.txt</code>에서 <code>sample content</code>를 확인했고, 삭제 후 <code>archive</code> 폴더가 비어 있는 것을 확인했다.</p>
-<p data-source-line="54" data-source-line-end="55"><img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/36-terminal-file-ops.png" alt="터미널 파일 조작 실습" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/36-terminal-file-ops.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="54" data-source-line-end="55"><img src="evidence/36-terminal-file-ops.png" alt="터미널 파일 조작 실습" data-omv-local-src="evidence/36-terminal-file-ops.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <h2 id="5-linux-" tabindex="-1" data-source-line="56" data-source-line-end="57">5. Linux 파일 권한</h2>
 <p data-source-line="58" data-source-line-end="59">파일과 디렉터리의 권한을 변경하고 <code>ls -l</code>로 결과를 확인했다. <code>600</code>과 <code>700</code>으로 변경한 뒤 일반적인 파일 권한 <code>644</code>, 디렉터리 권한 <code>755</code>로 복구했다.</p>
 <pre data-source-line="60" data-source-line-end="69" class="language-bash" tabindex="0"><code class="language-bash"><span class="token function">chmod</span> <span class="token number">600</span> practice/first.txt
@@ -90,7 +90,7 @@
 <li><code>755</code>: 소유자는 읽기·쓰기·실행, 그룹과 기타 사용자는 읽기·실행</li>
 <li>디렉터리의 <code>x</code> 권한은 디렉터리 안으로 접근하는 데 필요하다.</li>
 </ul>
-<p data-source-line="74" data-source-line-end="75"><img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/08-permissions-before.png" alt="권한 변경 전" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/08-permissions-before.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="74" data-source-line-end="75"><img src="evidence/08-permissions-before.png" alt="권한 변경 전" data-omv-local-src="evidence/08-permissions-before.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <h2 id="6-docker-" tabindex="-1" data-source-line="77" data-source-line-end="78">6. Docker 설치 및 기본 점검</h2>
 <p data-source-line="79" data-source-line-end="80">Docker 버전과 엔진 연결 상태를 확인했다. <code>docker info</code>의 Server 항목에서 엔진 버전과 Linux 서버 정보를 확인했다.</p>
 <pre data-source-line="81" data-source-line-end="89" class="language-bash" tabindex="0"><code class="language-bash"><span class="token function">docker</span> <span class="token parameter variable">--version</span>
@@ -101,23 +101,23 @@
 <span class="token function">docker</span> stats --no-stream ubuntu-persistent
 </code></pre>
 <p data-source-line="90" data-source-line-end="91"><code>docker stats</code> 실행 당시 <code>ubuntu-persistent</code> 컨테이너의 CPU와 메모리 사용량이 출력됐다.</p>
-<p data-source-line="92" data-source-line-end="97"><img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/10-docker-info.png" alt="Docker 엔진 정보" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/10-docker-info.png" loading="lazy" decoding="async" data-omv-max-mb="24">
-<img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/12-docker-images.png" alt="Docker 이미지 목록" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/12-docker-images.png" loading="lazy" decoding="async" data-omv-max-mb="24">
-<img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/13-docker-ps-a.png" alt="전체 컨테이너 목록" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/13-docker-ps-a.png" loading="lazy" decoding="async" data-omv-max-mb="24">
-<img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/18-docker-logs.png" alt="Docker 로그" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/18-docker-logs.png" loading="lazy" decoding="async" data-omv-max-mb="24">
-<img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/19-docker-stats.png" alt="Docker 리소스 사용량" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/19-docker-stats.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="92" data-source-line-end="97"><img src="evidence/10-docker-info.png" alt="Docker 엔진 정보" data-omv-local-src="evidence/10-docker-info.png" loading="lazy" decoding="async" data-omv-max-mb="24">
+<img src="evidence/12-docker-images.png" alt="Docker 이미지 목록" data-omv-local-src="evidence/12-docker-images.png" loading="lazy" decoding="async" data-omv-max-mb="24">
+<img src="evidence/13-docker-ps-a.png" alt="전체 컨테이너 목록" data-omv-local-src="evidence/13-docker-ps-a.png" loading="lazy" decoding="async" data-omv-max-mb="24">
+<img src="evidence/18-docker-logs.png" alt="Docker 로그" data-omv-local-src="evidence/18-docker-logs.png" loading="lazy" decoding="async" data-omv-max-mb="24">
+<img src="evidence/19-docker-stats.png" alt="Docker 리소스 사용량" data-omv-local-src="evidence/19-docker-stats.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <h2 id="7-" tabindex="-1" data-source-line="98" data-source-line-end="99">7. 컨테이너 실행 및 관리</h2>
 <h3 id="hello-world" tabindex="-1" data-source-line="100" data-source-line-end="101">hello-world</h3>
 <pre data-source-line="102" data-source-line-end="105" class="language-bash" tabindex="0"><code class="language-bash"><span class="token function">docker</span> run hello-world
 </code></pre>
 <p data-source-line="106" data-source-line-end="107"><code>Hello from Docker!</code>가 출력되어 Docker 클라이언트와 엔진의 연결 및 컨테이너 실행을 확인했다.</p>
-<p data-source-line="108" data-source-line-end="109"><img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/11-hello-world.png" alt="hello-world 실행" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/11-hello-world.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="108" data-source-line-end="109"><img src="evidence/11-hello-world.png" alt="hello-world 실행" data-omv-local-src="evidence/11-hello-world.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <h3 id="ubuntu-" tabindex="-1" data-source-line="110" data-source-line-end="111">Ubuntu 컨테이너</h3>
 <pre data-source-line="112" data-source-line-end="115" class="language-bash" tabindex="0"><code class="language-bash"><span class="token function">docker</span> run <span class="token parameter variable">--name</span> ubuntu-practice <span class="token parameter variable">-it</span> ubuntu <span class="token function">bash</span>
 </code></pre>
 <p data-source-line="116" data-source-line-end="117">컨테이너 안에서 <code>ls</code>로 파일시스템을 확인하고 <code>echo container-ok</code>를 실행했다. 이 셸에서 <code>exit</code>하자 컨테이너 상태가 <code>Exited (0)</code>으로 바뀌었다.</p>
-<p data-source-line="118" data-source-line-end="120"><img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/14-ubuntu-container.png" alt="Ubuntu 컨테이너 내부 명령" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/14-ubuntu-container.png" loading="lazy" decoding="async" data-omv-max-mb="24">
-<img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/15-ubuntu-exit.png" alt="exit 후 컨테이너 상태" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/15-ubuntu-exit.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="118" data-source-line-end="120"><img src="evidence/14-ubuntu-container.png" alt="Ubuntu 컨테이너 내부 명령" data-omv-local-src="evidence/14-ubuntu-container.png" loading="lazy" decoding="async" data-omv-max-mb="24">
+<img src="evidence/15-ubuntu-exit.png" alt="exit 후 컨테이너 상태" data-omv-local-src="evidence/15-ubuntu-exit.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <h3 id="exec-attach-" tabindex="-1" data-source-line="121" data-source-line-end="122">exec와 attach 비교</h3>
 <p data-source-line="123" data-source-line-end="124"><code>ubuntu-persistent</code>를 백그라운드에서 실행한 다음 <code>docker exec</code>로 새 셸을 열었다. 새 셸에서 <code>exit</code>해도 컨테이너의 메인 프로세스는 계속 실행됐다. <code>docker attach</code>로 메인 프로세스에 연결한 뒤 <code>Ctrl+P</code>, <code>Ctrl+Q</code>를 눌러 연결만 끊었고, 컨테이너 상태가 계속 <code>Up</code>인 것을 확인했다.</p>
 <pre data-source-line="125" data-source-line-end="131" class="language-bash" tabindex="0"><code class="language-bash"><span class="token function">docker</span> run <span class="token parameter variable">-dit</span> <span class="token parameter variable">--name</span> ubuntu-persistent ubuntu <span class="token function">bash</span>
@@ -125,8 +125,8 @@
 <span class="token function">docker</span> <span class="token function">ps</span> <span class="token parameter variable">--filter</span> <span class="token assign-left variable">name</span><span class="token operator">=</span>ubuntu-persistent
 <span class="token function">docker</span> attach ubuntu-persistent
 </code></pre>
-<p data-source-line="132" data-source-line-end="134"><img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/16-exec-container-keeps-running.png" alt="exec 후 컨테이너 유지" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/16-exec-container-keeps-running.png" loading="lazy" decoding="async" data-omv-max-mb="24">
-<img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/17-attach-detach.png" alt="attach 연결 종료 후 컨테이너 유지" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/17-attach-detach.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="132" data-source-line-end="134"><img src="evidence/16-exec-container-keeps-running.png" alt="exec 후 컨테이너 유지" data-omv-local-src="evidence/16-exec-container-keeps-running.png" loading="lazy" decoding="async" data-omv-max-mb="24">
+<img src="evidence/17-attach-detach.png" alt="attach 연결 종료 후 컨테이너 유지" data-omv-local-src="evidence/17-attach-detach.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <h2 id="8-dockerfile-" tabindex="-1" data-source-line="135" data-source-line-end="136">8. Dockerfile 커스텀 이미지</h2>
 <p data-source-line="137" data-source-line-end="138">기존 베이스 이미지 <code>nginx:alpine</code>에 프로젝트의 정적 HTML을 복사해 커스텀 이미지를 만들었다.</p>
 <pre data-source-line="139" data-source-line-end="146" class="language-dockerfile" tabindex="0"><code class="language-dockerfile">FROM nginx:alpine
@@ -144,25 +144,25 @@ EXPOSE 80
 </ul>
 <pre data-source-line="153" data-source-line-end="156" class="language-bash" tabindex="0"><code class="language-bash"><span class="token function">docker</span> build <span class="token parameter variable">-t</span> mission-web:1.0 <span class="token builtin class-name">.</span>
 </code></pre>
-<p data-source-line="157" data-source-line-end="158"><img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/28-dockerfile-build.png" alt="Dockerfile 이미지 빌드" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/28-dockerfile-build.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="157" data-source-line-end="158"><img src="evidence/28-dockerfile-build.png" alt="Dockerfile 이미지 빌드" data-omv-local-src="evidence/28-dockerfile-build.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <h2 id="9-" tabindex="-1" data-source-line="159" data-source-line-end="160">9. 포트 매핑 웹 접속</h2>
 <p data-source-line="161" data-source-line-end="162">호스트의 <code>8081</code> 포트와 컨테이너의 <code>80</code> 포트를 연결했다. 브라우저에서 <code>http://localhost:8081</code>로 접속해 페이지를 확인했다.</p>
 <pre data-source-line="163" data-source-line-end="166" class="language-bash" tabindex="0"><code class="language-bash"><span class="token function">docker</span> run <span class="token parameter variable">-d</span> <span class="token parameter variable">--name</span> mission-web-proof <span class="token parameter variable">-p</span> <span class="token number">8081</span>:80 mission-web:1.0
 </code></pre>
 <p data-source-line="167" data-source-line-end="168"><code>-p 호스트포트:컨테이너포트</code> 형식으로 포트를 연결한다. 컨테이너 포트만 지정하면 호스트 브라우저에서 바로 접근할 수 없기 때문에 포트 매핑이 필요하다.</p>
-<p data-source-line="169" data-source-line-end="171"><img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/29-port-container-start.png" alt="포트 매핑 컨테이너 실행" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/29-port-container-start.png" loading="lazy" decoding="async" data-omv-max-mb="24">
-<img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/30-port-browser.png" alt="8081 포트 브라우저 접속" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/30-port-browser.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="169" data-source-line-end="171"><img src="evidence/29-port-container-start.png" alt="포트 매핑 컨테이너 실행" data-omv-local-src="evidence/29-port-container-start.png" loading="lazy" decoding="async" data-omv-max-mb="24">
+<img src="evidence/30-port-browser.png" alt="8081 포트 브라우저 접속" data-omv-local-src="evidence/30-port-browser.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <h2 id="10-" tabindex="-1" data-source-line="172" data-source-line-end="173">10. 바인드 마운트 변경 반영</h2>
 <p data-source-line="174" data-source-line-end="175">WSL 프로젝트의 <code>site</code> 디렉터리를 Nginx 컨테이너의 웹 루트에 연결했다. 호스트의 <code>site/index.html</code>에서 버전을 <code>1.0</code>에서 <code>1.1</code>로 바꾸고 브라우저를 새로고침해, 이미지를 다시 빌드하지 않아도 변경이 반영되는 것을 확인했다.</p>
 <pre data-source-line="176" data-source-line-end="182" class="language-bash" tabindex="0"><code class="language-bash"><span class="token function">docker</span> run <span class="token parameter variable">-d</span> <span class="token parameter variable">--name</span> mission-bind-proof <span class="token punctuation">\</span>
   <span class="token parameter variable">-p</span> <span class="token number">8082</span>:80 <span class="token punctuation">\</span>
-  <span class="token parameter variable">-v</span> /home/hangang2221/projects/dev-workstation-mission/site:/usr/share/nginx/html:ro <span class="token punctuation">\</span>
+  <span class="token parameter variable">-v</span> $HOME/projects/dev-workstation-mission/site:/usr/share/nginx/html:ro <span class="token punctuation">\</span>
   nginx:alpine
 </code></pre>
 <p data-source-line="183" data-source-line-end="184"><code>:ro</code>는 컨테이너에서 마운트된 파일을 읽기 전용으로 사용한다는 뜻이다. 호스트 파일 편집은 가능하다.</p>
-<p data-source-line="185" data-source-line-end="188"><img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/31-bind-container-start.png" alt="바인드 마운트 컨테이너 실행" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/31-bind-container-start.png" loading="lazy" decoding="async" data-omv-max-mb="24">
-<img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/33-bind-host-change.png" alt="호스트 파일 변경" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/33-bind-host-change.png" loading="lazy" decoding="async" data-omv-max-mb="24">
-<img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/34-bind-after.png" alt="변경 후 브라우저 페이지" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/34-bind-after.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="185" data-source-line-end="188"><img src="evidence/31-bind-container-start.png" alt="바인드 마운트 컨테이너 실행" data-omv-local-src="evidence/31-bind-container-start.png" loading="lazy" decoding="async" data-omv-max-mb="24">
+<img src="evidence/33-bind-host-change.png" alt="호스트 파일 변경" data-omv-local-src="evidence/33-bind-host-change.png" loading="lazy" decoding="async" data-omv-max-mb="24">
+<img src="evidence/34-bind-after.png" alt="변경 후 브라우저 페이지" data-omv-local-src="evidence/34-bind-after.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <h2 id="11-docker-" tabindex="-1" data-source-line="189" data-source-line-end="190">11. Docker 볼륨 영속성</h2>
 <p data-source-line="191" data-source-line-end="192">이름 있는 볼륨 <code>mission-data</code>를 만들고 <code>volume-writer</code> 컨테이너의 <code>/data</code>에 연결했다. 파일을 작성한 뒤 컨테이너를 삭제하고, 새 <code>volume-reader</code> 컨테이너에서 같은 파일을 읽었다. 컨테이너 삭제 후에도 볼륨의 데이터가 유지되는 것을 확인했다.</p>
 <pre data-source-line="193" data-source-line-end="200" class="language-bash" tabindex="0"><code class="language-bash"><span class="token function">docker</span> volume create mission-data
@@ -172,11 +172,11 @@ EXPOSE 80
 <span class="token function">docker</span> run <span class="token parameter variable">--name</span> volume-reader <span class="token parameter variable">-v</span> mission-data:/data ubuntu <span class="token function">cat</span> /data/proof.txt
 </code></pre>
 <p data-source-line="201" data-source-line-end="202">마지막 명령에서 <code>volume-survived</code>가 출력됐다. 컨테이너의 생명주기와 볼륨의 생명주기는 별개다.</p>
-<p data-source-line="203" data-source-line-end="208"><img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/20-volume-create.png" alt="볼륨 생성" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/20-volume-create.png" loading="lazy" decoding="async" data-omv-max-mb="24">
-<img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/21-volume-writer-start.png" alt="볼륨 연결 컨테이너 실행" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/21-volume-writer-start.png" loading="lazy" decoding="async" data-omv-max-mb="24">
-<img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/22-volume-write.png" alt="볼륨 파일 작성 및 확인" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/22-volume-write.png" loading="lazy" decoding="async" data-omv-max-mb="24">
-<img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/23-volume-writer-removed.png" alt="작성 컨테이너 삭제" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/23-volume-writer-removed.png" loading="lazy" decoding="async" data-omv-max-mb="24">
-<img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/24-volume-persistence-after-delete.png" alt="삭제 후 새 컨테이너에서 데이터 확인" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/24-volume-persistence-after-delete.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="203" data-source-line-end="208"><img src="evidence/20-volume-create.png" alt="볼륨 생성" data-omv-local-src="evidence/20-volume-create.png" loading="lazy" decoding="async" data-omv-max-mb="24">
+<img src="evidence/21-volume-writer-start.png" alt="볼륨 연결 컨테이너 실행" data-omv-local-src="evidence/21-volume-writer-start.png" loading="lazy" decoding="async" data-omv-max-mb="24">
+<img src="evidence/22-volume-write.png" alt="볼륨 파일 작성 및 확인" data-omv-local-src="evidence/22-volume-write.png" loading="lazy" decoding="async" data-omv-max-mb="24">
+<img src="evidence/23-volume-writer-removed.png" alt="작성 컨테이너 삭제" data-omv-local-src="evidence/23-volume-writer-removed.png" loading="lazy" decoding="async" data-omv-max-mb="24">
+<img src="evidence/24-volume-persistence-after-delete.png" alt="삭제 후 새 컨테이너에서 데이터 확인" data-omv-local-src="evidence/24-volume-persistence-after-delete.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <h2 id="12-git-github-" tabindex="-1" data-source-line="209" data-source-line-end="210">12. Git 및 GitHub 연결</h2>
 <p data-source-line="211" data-source-line-end="212">기본 브랜치를 <code>main</code>으로 설정하고 GitHub 저장소 <code>Ricecake132/dev-workstation-mission</code>을 원격 저장소 <code>origin</code>으로 연결했다. GitHub CLI 브라우저 인증 후 Git 인증에 연결했다. 토큰은 원격 주소나 README에 저장하지 않는다.</p>
 <pre data-source-line="213" data-source-line-end="219" class="language-bash" tabindex="0"><code class="language-bash"><span class="token function">git</span> config <span class="token parameter variable">--global</span> <span class="token parameter variable">--list</span>
@@ -185,8 +185,8 @@ EXPOSE 80
 gh auth status
 </code></pre>
 <p data-source-line="220" data-source-line-end="221">인증 정보는 공개하지 않도록 Git 설정 캡처의 이메일을 가렸다. 원격 주소에는 토큰이 포함되지 않은 HTTPS 주소를 사용한다.</p>
-<p data-source-line="223" data-source-line-end="225"><img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/27-github-auth-success.png" alt="GitHub CLI 로그인 확인" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/27-github-auth-success.png" loading="lazy" decoding="async" data-omv-max-mb="24">
-<img src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/35-git-config.png" alt="Git 사용자 설정" data-omv-local-src="file:///home/hangang2221/projects/dev-workstation-mission/evidence/35-git-config.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
+<p data-source-line="223" data-source-line-end="225"><img src="evidence/27-github-auth-success.png" alt="GitHub CLI 로그인 확인" data-omv-local-src="evidence/27-github-auth-success.png" loading="lazy" decoding="async" data-omv-max-mb="24">
+<img src="evidence/35-git-config.png" alt="Git 사용자 설정" data-omv-local-src="evidence/35-git-config.png" loading="lazy" decoding="async" data-omv-max-mb="24"></p>
 <h2 id="13-" tabindex="-1" data-source-line="226" data-source-line-end="227">13. 트러블슈팅</h2>
 <h3 id="-1-docker-api-" tabindex="-1" data-source-line="228" data-source-line-end="229">사례 1: Docker API에 연결할 수 없음</h3>
 <ul>
